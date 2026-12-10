@@ -1,0 +1,29 @@
+# Unity regenerates these directories.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Bb]uild/
+/[Bb]uilds/
+
+# Local editor and IDE files.
+/.vscode/
+/.idea/
+/.vs/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.wlt
+
+# Local art-generation drafts outside Unity.
+/generated_images/
+
+# Operating system files.
+.DS_Store
+Thumbs.db
